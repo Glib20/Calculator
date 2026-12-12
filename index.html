@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="calc">
+    <input type="text" id="screen" placeholder="0" readonly>
+
+    <section class="keys">
+      <button type="button" data-num="7">7</button>
+      <button type="button" data-num="8">8</button>
+      <button type="button" data-num="9">9</button>
+      <button type="button" data-op="/">/</button>
+
+      <button type="button" data-num="4">4</button>
+      <button type="button" data-num="5">5</button>
+      <button type="button" data-num="6">6</button>
+      <button type="button" data-op="*">*</button>
+
+      <button type="button" data-num="1">1</button>
+      <button type="button" data-num="2">2</button>
+      <button type="button" data-num="3">3</button>
+      <button type="button" data-op="-">-</button>
+
+      <button type="button" data-action="clear" class="clear">C</button>
+      <button type="button" data-num="0">0</button>
+      <button type="button" data-num=".">.</button>
+      <button type="button" data-op="+">+</button>
+
+      <button type="button" data-action="eq" class="eq">=</button>
+      <button type="button" data-cur="usd" class="cur">USD</button>
+      <button type="button" data-cur="eur" class="cur">EUR</button>
+      <button type="button" data-cur="gbp" class="cur">GBP</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
